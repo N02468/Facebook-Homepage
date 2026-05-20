@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react'
+import Logo from './assets/Facebook_Logo_2023-removebg-preview.png'
 
-function App() {
+import Login from './components/login'
+
+import './App.css'
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <img className="logo" src={Logo} alt="Facebook Logo" />
+      <div className="parent">
+      <img className="icon-card" src="https://static.xx.fbcdn.net/rsrc.php/y0/r/U45qBJmWVHU.webp" alt='Facebook Explore' />
+      </div>
+      <h1 className="explore-text" >Explore the things <br /> <span style={{ color: 'blue',fontWeight : 'bolder' }}>you love</span> .</h1>
+      
+      {/* vertical line */}
+      <div className="v-line"></div>
+      
+      <div className="section-divider"></div>
+      <Login />
+      
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
